@@ -1,0 +1,6 @@
+{
+  "program": "Example Program (fictitious)",
+  "include": ["example.com", "*.example.com"],
+  "exclude": ["status.example.com"],
+  "rate_limit": 2
+}
